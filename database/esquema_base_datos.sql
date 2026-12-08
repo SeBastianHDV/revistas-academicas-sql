@@ -1,4 +1,4 @@
-SQL
+--SQL
 -- ============================================================================
 -- PROYECTO / PROJECT: Arquitectura de Datos Bibliométricos y Consultas SQL Comentadas
 --                      Bibliometric Data Architecture and Annotated SQL Queries
