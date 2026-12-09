@@ -37,7 +37,9 @@ revistas-academicas-sql/
 
 ### General Description 
 
-**Bibliometric Data Architecture and Annotated SQL Queries** is an interdisciplinary project bridging data engineering and data analytics with historiography, philosophy of language, and mixed-methods research. Built on a normalized relational model covering international academic journals, disciplines, and scientific articles gathered via Perplexity, this repository documents how to scale SQL queries toward business analytics and data science using three-layered commentary: logical-epistemological rigor, technical performance, and clear translation for decision-making.
+**Bibliometric Data Architecture and Annotated SQL Queries** is an interdisciplinary project bridging data engineering and data analytics with historiography, 
+philosophy of language, and mixed-methods research. Built on a normalized relational model covering international 
+academic journals, disciplines, and scientific articles gathered via Perplexity, this repository documents how to scale SQL queries toward business analytics and data science using three-layered commentary: logical-epistemological rigor, technical performance, and clear translation for decision-making.
 
 ### Methodological and Technical Pillars
 - **Third Normal Form (3FN) Relational Modeling:** Design of tables and indexes with full, explicit, and unabbreviated names to represent many-to-many relationships across journals, articles, and multiple disciplines, which are: History, Economics, Politics, Mathematics, Data Science-Engineering-Analytics, and Philosophy.
