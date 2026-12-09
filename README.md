@@ -18,7 +18,7 @@
   2. **Capa Técnica y de Escalabilidad:** Evaluación de planes de ejecución, estrategia de indexación, integridad referencial y preparación del código para grandes volúmenes de registros.
   3. **Capa Llana para Toma de Decisiones:** Traducción ejecutiva de los resultados para investigadores, comités editoriales y equipos de negocio sin formación técnica en SQL.
 
-### Estructura del Repositorio
+## Estructura del Repositorio
 ```text
 revistas-academicas-sql/
 ├── database/
